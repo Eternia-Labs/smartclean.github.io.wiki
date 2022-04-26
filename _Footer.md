@@ -1,1 +1,1 @@
-© 2021, SmartClean Technologies Pte. Ltd. All rights reserved.
+© 2022, SmartClean Technologies Pte. Ltd. All rights reserved.
